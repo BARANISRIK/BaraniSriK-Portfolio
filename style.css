@@ -1,0 +1,420 @@
+*{
+    margin:0;
+    padding:0;
+    scroll-behavior: smooth;
+}
+.menulist{
+    display: flex;
+    font-family:"Montserrat", sans-serif;
+    align-items: center;
+}
+.menu{
+    list-style: none;
+    margin-left:30px;
+    margin-top:50px;
+}
+#navbar{
+    padding-left:120px;
+    background-color: black;
+    position: fixed;
+    z-index: 10;
+    width:100%;
+}
+#navbar a{
+    color:white;
+    position: relative;
+    text-decoration: none; /* remove default underline */
+}
+#navbar a:hover{
+    color:#1387c1;
+}
+#navbar a:hover::after {
+    content: "";
+    position: absolute;
+    left: 0%;         /* start a bit inside (so it's half) */
+    bottom: -10px;      /* moves border DOWN from text */
+    width: 50%;        /* only half underline */
+    height: 2px;       /* thickness */
+    background-color: #1387c1; /* your theme color */
+}
+
+#banner{
+    display: flex;
+    padding:100px;
+    padding-left:150px;
+    background-color: black;
+}
+.banner-left{
+    flex:1;
+    margin-top: 100px;
+}
+.banner-right{
+    flex:1;
+    margin-top: 100px;
+}
+.first{
+     font-family:"Montserrat", sans-serif;
+     color:white;
+     font-size: 50px;
+}
+.second{
+    font-family:"Montserrat", sans-serif;
+     color:#1387c1;
+     font-size: 50px;
+     margin-top:10px;
+}
+.third{
+    font-family:"Montserrat", sans-serif;
+     color:white;
+     font-size: 30px;
+     margin-top:20px;
+}
+.fourth{
+    color:#bcc7cc;
+    font-size:20px;
+    margin-top:20px;
+    font-family: "Lato", sans-serif;
+}
+.button1{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1387c1;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: "Montserrat", sans-serif;
+    margin:30px 0px;
+    font-weight: bolder;
+}
+.button1:hover {
+    background-color:white;
+    color:#1387c1;
+}
+.button2{
+    display: inline-block;
+    padding: 10px 20px;
+    border:2px solid #1387c1;
+    color:#1387c1;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: "Montserrat", sans-serif;
+    margin: 50px;
+    font-weight: bolder;
+}
+.button2:hover {
+    color: white;
+    background: #1387c1;
+}
+/* Social Icons */
+.icons {
+  display: flex;
+  margin-top: 30px;
+  gap: 15px;
+}
+
+.icon-circle {
+  width: 50px;
+  height: 50px;
+  background: #212121;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.icon-circle i {
+  font-size: 25px;
+}
+
+.icon-circle:hover {
+  background: #1387c1;
+  color: white;
+}
+.banner-right{
+    .profile{
+        width: 400px;          /* set size */
+        height: 400px;         /* make it equal width & height */
+        border-radius: 20px;    /* makes it a perfect circle */
+       margin-left:150px;
+    }
+}
+#skills{
+    padding:0px 300px;
+     background-color: black;
+}
+
+#skills .heading{
+    font-family:"Montserrat", sans-serif;
+    color:white;
+    text-align: center;
+    font-size:25px;
+}
+.flip-card {
+  background: transparent;
+  width: 200px;
+  height: 200px;
+  perspective: 1000px;
+  margin: 50px auto;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1387c1;  /* Blue background */
+  color: white;         /* White text */
+}
+
+.flip-card-front {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+  flex-direction: column;
+}
+
+.flip-card-back ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: transparent;  /* remove black */
+}
+
+.flip-card-back li {
+  font-size: 18px;
+  color: white;             /* ensure white text */
+  background: transparent;  /* remove black */
+  margin: 5px 0;            /* spacing between items */
+}
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* center the row */
+  gap: 40px;               /* spacing between cards */
+  margin-top: 30px;
+}
+
+#courses{
+    padding:100px;
+     background-color: black;
+}
+
+#courses h1{
+    font-family:"Montserrat", sans-serif;
+    color:white;
+    text-align: center;
+    font-size:35px;
+    margin-bottom: 100px;
+}
+.slideshow-container {
+  position: relative;
+  max-width: 800px;   /* size of slideshow */
+  margin: auto;       /* centers it */
+  text-align: center;
+}
+
+.slide {
+  display: none;   /* hide all slides by default */
+}
+
+.slide img {
+  width: 100%;
+  max-height: 500px; /* keep certificates readable */
+  object-fit: contain;
+  border: 2px solid #333;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.active {
+  display: block;   /* only active slide shows */
+}
+
+/* Buttons */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 24px;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover, .next:hover {
+  background-color: black;
+}
+
+#project .heading{
+    font-family:"Montserrat", sans-serif;
+    color:white;
+    text-align: center;
+    font-size:35px;
+    margin-bottom: 100px;
+}
+#project{
+    font-family:"Montserrat", sans-serif;
+    padding:0px 300px;
+     background-color: black;
+     padding:100px;
+}
+.one{
+    padding:25px 40px;
+    background: white;
+    border-radius: 15px;
+   
+}
+.one h1{
+    color:#1387c1;
+    margin-bottom:10px;
+}
+.one ul{
+    margin-bottom: 10px;
+}
+.one h3{
+    color:#1387c1;
+}
+.one{
+    margin-top: 70px;
+}
+.one:hover{
+    border:5px solid #1387c1 ; 
+    cursor: pointer;
+}
+.one a{
+    margin-left: 20px;
+}
+#resume{
+    background: black;
+    padding: 100px;
+}
+#resume .heading{
+    font-family:"Montserrat", sans-serif;
+    color:white;
+    text-align: center;
+    font-size:35px;
+    margin-bottom: 100px;
+}
+
+#resume .resumeactlink{
+    color: white;
+}
+#contact{
+    font-family:"Montserrat", sans-serif;
+    background: black;
+    padding: 100px;
+}
+#contact .heading{
+    color:white;
+    text-align: center;
+    font-size:35px;
+    margin-bottom: 100px;
+}
+.con{
+    display: flex;
+}
+.con-left{
+    padding:15px;
+    border:2px solid white;
+    flex:1;
+    color:white;
+}
+.con-right{
+    padding:15px;
+    border:2px solid white;
+    flex:2;
+    color:white;
+    margin-left: 40px;
+}
+.location{
+    display: flex;
+    color:white;
+}
+.phone{
+     display: flex;
+    color:white;
+}
+.email{
+   display: flex;
+    color:white; 
+}
+.fa-location-dot{
+    color:white;
+    font-size: medium;
+}
+
+.iname{
+    height:30px;
+    width:300px;
+    margin-top: 10px;
+}
+.iemail{
+    margin-left: 20px;
+    height:30px;
+    width:300px;
+}
+.imsg{
+    margin-top:10px;
+    height:100px;
+    width:300px;
+}
+.button3{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1387c1;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: "Montserrat", sans-serif;
+    margin:30px 0px;
+    font-weight: bolder;
+    margin-left:300px;
+}
+#copyrights{
+    color:white;
+    text-align: center;
+     background-color: black;
+}
+.icon{
+    display:flex;
+    margin-left:630px;
+    margin-top:20px;
+}
+.icon-circle{
+    margin-left:10px!important; 
+}
+
+
+
+
+
