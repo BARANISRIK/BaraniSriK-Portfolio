@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <script src="app.js" defer></script>
 </head>
 <body>
@@ -26,7 +27,7 @@
 
     <!-- BANNER -->
     <section id="banner" name="banner">
-        <aside class="banner-left">
+        <div class="banner-left" data-aos="fade-right">
             <h1 class="first">Hello, I'm</h1>
             <h1 class="second">Barani Sri K</h1>
             <h2 class="third">Frontend Developer</h2>
@@ -49,9 +50,10 @@
                     <i class="fa fa-instagram"></i>
                 </a>
             </div>
-        </aside>
+        </div>
         <div class="banner-right">
-            <img src="images/S 1693   PP  001   Baranisri (1).jpg" height="300" width="300" class="profile">
+            
+            <img src="images/S 1693   PP  001   Baranisri (1).jpg" height="300" width="300" class="profile" data-aos="zoom-in">
         </div>
     </section>
 
@@ -62,7 +64,7 @@
   </div>
 
   <!-- 🔹 First Row -->
-  <div class="card-container">
+  <div class="card-container" data-aos="fade-down">
     <!-- First Flip Card -->
     <div class="flip-card">
       <div class="flip-card-inner">
@@ -111,7 +113,7 @@
   </div> <!-- end first row -->
 
   <!-- 🔹 Second Row -->
-  <div class="card-container">
+  <div class="card-container" data-aos="fade-up">
     <!-- Fourth Flip Card -->
     <div class="flip-card">
       <div class="flip-card-inner">
@@ -146,7 +148,7 @@
 
 <section id="courses" name="courses">
         <h1>Courses and Certifications</h1>
-        <div class="slideshow-container">
+        <div class="slideshow-container" data-aos="zoom-in">
 
   <!-- Certificate 1 -->
   <div class="slide active">
@@ -180,7 +182,7 @@
 
 <section id="project">
     <h1 class="heading">Projects</h1>
-    <div class="one">
+    <div class="one" data-aos="fade-up-right">
         <h1>Diabetes Mellitus Prediction using Random Forest <a href="https://github.com/BARANISRIK/Diabetes-Prediction" target="_blank">Link</a></h1>
         <ul>
             <li>Developed a Random Forest–based machine learning model to classify patients as diabetic or non-diabetic
@@ -191,7 +193,7 @@ based on medical parameters.</li>
         <p>Python, Scikit-learn, Pandas, Random Forest, Flask, Jupyter Notebook.</p>
     </div>
     
-    <div class="one">
+    <div class="one" data-aos="fade-up-left">
         <h1>PDF to polyglot speech synthesis using Python <a href="https://github.com/BARANISRIK/Multilingual-speech" target="_blank">Link</a></h1>
         <ul>
             <li>Developed an intelligent system to convert PDF documents into natural-sounding multilingual speech for
@@ -202,7 +204,7 @@ accessibility.
         <h3>Tech Stack:</h3>
         <p>Python, gTTS, Google Translate API, PyPDF2, langdetect.</p>
     </div>
-    <div class="one">
+    <div class="one" data-aos="fade-up-right" >
         <h1>Snake Game Implementation using JavaScript <a href="https://github.com/BARANISRIK/snake-game" target="_blank">Link</a></h1>
         <ul>
             <li>A classic Snake Game built using JavaScript, HTML, and CSS where the player controls a snake to eat food and grow.</li>
@@ -211,7 +213,8 @@ accessibility.
         <h3>Tech Stack:</h3>
         <p>HTML5, CSS3,JavaScript,canvas.</p>
     </div>
-    <div class="one">
+
+    <div class="one" data-aos="fade-up-left">
         <h1>Amazon Clone using HTML and CSS <a href="https://github.com/BARANISRIK/Amazon-clone" target="_blank">Link</a></h1>
         <ul>
             <li>Built a static Amazon-inspired e-commerce homepage with header, navigation bar, search bar, product
@@ -225,61 +228,37 @@ appeal.</li>
 </section>
 <section id="resume">
     <h1 class="heading">Resume</h1>
+    <div class="resumebox" data-aos="flip-up"> 
    <h1 class="heading"><a href="https://drive.google.com/file/d/1y9y3PvhGB-O_qZyjQ3oaiysc1Rwp4Xpy/view?usp=sharing" target="_blank">Link</a></h1>
+   </div>
 </section>
-<section id="contact">
-    <h1 class="heading">Contact</h1>
-    <div class="con">
-        <div class="con-left">
-            <h1>Contact Info</h1>
-        <div class="location">
-            <div class="loc-left">
-                
-            </div>
-            <div class="loc-right">
-                <h1>Location</h1>
-                <p>3 Pallivasal lane,</p>
-                <p>Cuddalore Port</p>
-                <p>Cuddalore-607003</p>
-            </div>
-        </div>
-        <div class="phone">
-            <div class="phone-left">
-               <i class="fa-solid fa-location-dot"></i> 
-            </div>
-            <div class="phone-right">
-                <h1>Phone Number</h1>
-                <p>8015777585</p>
-                <p>6383118163</p>
-            </div>
-        </div>
-        <div class="email">
-            <div class="email-left">
-                
-            </div>
-            <div class="email-right">
-                <h1>Email Address</h1>
-                <p>barani2004sri@gmail.com</p>
-            </div>
-        </div>
-    </div>
-        <div class="con-right">
-            <h1>Get In Touch</h1>
-            <div>
-                <input type="" placeholder="Your Name" class="iname">
-                <input type="" placeholder="Your Email" class="iemail">
-            </div>
-            <div>
-                <input type="" placeholder="Subject" class="iname">
-            </div>
-            <div>
-                <input type="" placeholder="Message" class="imsg">
-            </div>
-            <a href="" class="button3">Send Message</a>
 
-        </div>
-    </div>
-</section>
+      <!-- Contact -->
+     <section id="contact">
+      <h1 class="heading">Contact</h1>
+               <div class="contact-box" data-aos="fade-up"
+     data-aos-duration="3000">
+                <h1 class="head">Get In Touch</h1>
+                <form>
+                  <div class="row">
+                    <label>Name : </label>
+                    <input type="" placeholder=" Your Name">
+                  </div>
+                  <div class="row">
+                    <label>Email : </label>
+                    <input type="" placeholder=" Your Email">
+                  </div>
+                  <div class="row">
+                    <label>Subject : </label>
+                    <input type="" placeholder=" Subject">
+                  </div>
+                  <div class="row1">
+                  <label>Message : </label>
+                    <input type="" placeholder=" Message">
+                  </div>
+                  <a href="#contact" class="button4">Send Message </a>
+                </form>
+               </div>
 
         <!-- COPYRIGHT -->
     <section id="copyrights">
@@ -299,7 +278,10 @@ appeal.</li>
             </a>
         </div>
     </section>
-
-    
 </body>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+  <script>
+    AOS.init();
+  </script>
 </html>
